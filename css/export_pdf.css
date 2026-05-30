@@ -1,0 +1,235 @@
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; font-size:11px; color:#111; background:#fff; }
+
+.kop-surat {
+  display: flex;
+  align-items: center;
+  padding-bottom: 10px;
+  margin-bottom: 4px;
+}
+.kop-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-right: 16px;
+}
+.kop-teks {
+  flex: 1;
+  text-align: center;
+}
+.kop-teks .gereja-nama {
+  font-size: 20px;
+  font-weight: 900;
+  color: #1565C0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.kop-teks .gereja-fullname {
+  font-size: 10px;
+  color: #555;
+  margin-top: 2px;
+}
+.kop-teks .laporan-judul {
+  font-size: 13px;
+  font-weight: 900;
+  color: #111;
+  margin-top: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.kop-teks .laporan-sub {
+  font-size: 10px;
+  color: #555;
+  margin-top: 3px;
+}
+.kop-divider-top {
+  border: none;
+  border-top: 3px solid #1565C0;
+  margin-bottom: 2px;
+}
+.kop-divider-bottom {
+  border: none;
+  border-top: 1.5px solid #1565C0;
+  margin-bottom: 12px;
+}
+
+.info-cetak {
+  font-size: 10px;
+  color: #666;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+table.tbl-absensi {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 18px;
+  font-size: 10px;
+  table-layout: fixed;
+}
+table.tbl-absensi th {
+  color: #fff;
+  padding: 6px 5px;
+  text-align: center;
+  border: 1px solid #ccc;
+  font-size: 9.5px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+table.tbl-absensi th.nama-col {
+  text-align: left;
+  padding-left: 8px;
+}
+
+table.tbl-absensi th:nth-child(1),
+table.tbl-absensi td:nth-child(1) { width: 4%; }  
+table.tbl-absensi th:nth-child(2),
+table.tbl-absensi td:nth-child(2) { width: 33%; }  
+table.tbl-absensi th:nth-child(3),
+table.tbl-absensi td:nth-child(3) { width: 24%; } 
+table.tbl-absensi td {
+
+  padding: 5px 4px;
+  border: 1px solid #ddd;
+  text-align: center;
+  overflow: hidden;
+  white-space: nowrap;
+}
+table.tbl-absensi td.nama-td {
+  text-align: left;
+  padding-left: 8px;
+  font-weight: 600;
+}
+table.tbl-absensi tr:nth-child(even) td { background: #F0F4FF; }
+table.tbl-absensi td.hadir-check {
+  font-weight: 900;
+  font-size: 12px;
+}
+table.tbl-absensi td.total-cell {
+  font-weight: 900;
+}
+.row-total td {
+  background: #E8F0FE !important;
+  font-weight: 900;
+  color: #0D47A1;
+  white-space: nowrap;
+}
+.row-total td[colspan] {
+  text-align: center;
+  letter-spacing: 1px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.badge-persekutuan {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  letter-spacing: 0.3px;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.25);
+  border: 1px solid rgba(0,0,0,0.15);
+}
+
+table.tbl-summary {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 18px;
+  font-size: 10px;
+}
+table.tbl-summary th {
+  background: #0D47A1;
+  color: #fff;
+  padding: 6px 8px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+table.tbl-summary th.left { text-align: left; }
+table.tbl-summary td {
+  padding: 5px 8px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+table.tbl-summary td.left { text-align: left; }
+table.tbl-summary .badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #fff;
+}
+table.tbl-summary .total-row td {
+  background: #E3F2FD;
+  font-weight: 900;
+  color: #0D47A1;
+}
+
+table.tbl-rekap {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 18px;
+  font-size: 10px;
+}
+table.tbl-rekap th {
+  background: #1B5E20;
+  color: #fff;
+  padding: 6px 8px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+table.tbl-rekap th.left { text-align: left; }
+table.tbl-rekap td {
+  padding: 5px 8px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+table.tbl-rekap td.left { text-align: left; }
+table.tbl-rekap tr:nth-child(even) td { background: #F1F8E9; }
+table.tbl-rekap .total-row td {
+  background: #DCEDC8;
+  font-weight: 900;
+  color: #1B5E20;
+}
+table.tbl-rekap .rata-row td {
+  background: #C8E6C9;
+  font-weight: 900;
+  color: #1B5E20;
+  font-style: italic;
+}
+
+.section-title {
+  font-size: 11px;
+  font-weight: 900;
+  color: #1565C0;
+  margin-bottom: 5px;
+  padding: 4px 8px;
+  background: #E3F2FD;
+  border-left: 4px solid #1565C0;
+  border-radius: 0 4px 4px 0;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 18px;
+  padding-top: 8px;
+  border-top: 2px solid #1565C0;
+  font-size: 9px;
+  color: #888;
+}
+.footer strong { color: #1565C0; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { padding: 8px; }
+  table.tbl-absensi { font-size: 9px; }
+}
